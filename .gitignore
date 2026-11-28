@@ -1,0 +1,22 @@
+# Terraform downloaded providers and modules
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Variable files that may contain sensitive information
+*.tfvars
+*.tfvars.json
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Terraform plan files
+*.tfplan
+
+# Private keys and environment files
+*.pem
+*.env
+.env.*
