@@ -266,6 +266,17 @@ This project is intended for educational and demonstration purposes. A productio
 
 ![EC2 Instance]![alt text](image.png)
 
+## Troubleshooting and solutions 
+
+During the development and deployment of this project,
+several technical issues were encountered and resolved.
+
+| Issue | Cause | Solution |
+|---|---|---|
+| Module not installed | Terraform modules were not initialised | Executed terraform init |
+| Unsupported argument | Input variables were missing from child modules | Declared the required module variables |
+| Invalid AWS region configuration | Incorrect variable reference | Corrected the provider configuration |
+| Invalid SSH CIDR | Public IP address was missing CIDR notation | Added /32 to restrict SSH access to a single IP address |
 
 
 
