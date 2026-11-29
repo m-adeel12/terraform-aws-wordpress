@@ -267,11 +267,7 @@ This project is intended for educational and demonstration purposes. A productio
 ![EC2 Instance]![alt text](image.png)
 
 
-To avoid unnecessary AWS charges, destroy the infrastructure when it is no longer required.
 
-```bash
-terraform destroy
-```
 
 ## Future Improvements
 
